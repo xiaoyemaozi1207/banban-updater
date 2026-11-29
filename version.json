@@ -3,12 +3,12 @@
     {
       "version": "5.3.4",
       "versionText": "5.3.4 正式版",
-      "date": "2026-11-28",
-      "notes": "5.3.4 正式版：修复白板 4K 黑边、切白板贴纸残留、重开 PDF 视口丢失、缩放吸附误判、贴纸/笔迹下限；补齐存储配额提示、16MB 预检、文件模式清理清单和宿主异步读文件。",
+      "date": "2026-11-29",
+      "notes": "修正包内容：与 5.3.3.9 功能一致，只升版本号转正式版",
       "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v5.3.4/banban_5.3.4_desktop.zip",
       "portableDownload": "",
-      "md5": "2fc05bcc5762f8781aa33d152eb79d96",
-      "size": 3455454,
+      "md5": "a01119668afc053f23cc6b00918210c8",
+      "size": 3445419,
       "portableMd5": "",
       "portableSize": 0
     },
@@ -81,12 +81,12 @@
   ],
   "version": "5.3.4",
   "versionText": "5.3.4 正式版",
-  "date": "2026-11-28",
-  "notes": "5.3.4 正式版：修复白板 4K 黑边、切白板贴纸残留、重开 PDF 视口丢失、缩放吸附误判、贴纸/笔迹下限；补齐存储配额提示、16MB 预检、文件模式清理清单和宿主异步读文件。",
+  "date": "2026-11-29",
+  "notes": "修正包内容：与 5.3.3.9 功能一致，只升版本号转正式版",
   "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v5.3.4/banban_5.3.4_desktop.zip",
   "portableDownload": "",
-  "md5": "2fc05bcc5762f8781aa33d152eb79d96",
-  "size": 3455454,
+  "md5": "a01119668afc053f23cc6b00918210c8",
+  "size": 3445419,
   "portableMd5": "",
   "portableSize": 0
 }
