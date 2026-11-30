@@ -1,15 +1,27 @@
 {
-  "version": "6.0.0.2",
-  "versionText": "6.0.0.2 Beta",
+  "version": "6.0.0.3",
+  "versionText": "6.0.0.3 Beta",
   "date": "2026-11-30",
-  "notes": "首页独立白板；修复首次身份表单小屏裁切",
-  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.0.2/banban_6.0.0.2_beta_desktop.zip",
+  "notes": "取消“我的白板”列表；白板只保留新建空白；PDF内白板跟随PDF",
+  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.0.3/banban_6.0.0.3_beta_desktop.zip",
   "portableDownload": "",
-  "md5": "cc15cc9954888d0fd35aeb64c292f1e3",
-  "size": 3469939,
+  "md5": "449fa87fc916582e2051c146b52471c4",
+  "size": 3470060,
   "portableMd5": "",
   "portableSize": 0,
   "versions": [
+    {
+      "version": "6.0.0.3",
+      "versionText": "6.0.0.3 Beta",
+      "date": "2026-11-30",
+      "notes": "取消“我的白板”列表；白板只保留新建空白；PDF内白板跟随PDF",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.0.3/banban_6.0.0.3_beta_desktop.zip",
+      "portableDownload": "",
+      "md5": "449fa87fc916582e2051c146b52471c4",
+      "size": 3470060,
+      "portableMd5": "",
+      "portableSize": 0
+    },
     {
       "version": "6.0.0.2",
       "versionText": "6.0.0.2 Beta",
