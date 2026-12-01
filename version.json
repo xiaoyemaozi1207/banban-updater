@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "6.0.1",
+      "versionText": "6.0.1 正式版",
+      "date": "2026-12-01",
+      "notes": "6.0.0.3 Beta 转正：功能不变，只升版本号并关闭 Beta 标记；首页保留新建空白白板入口，PDF 白板/贴纸/长截屏/双指缩放平移全部保留",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1/banban_6.0.1_desktop.zip",
+      "portableDownload": "",
+      "md5": "3256241d8ff5d0e1c9a50a13d612fb94",
+      "size": 3470166,
+      "portableMd5": "",
+      "portableSize": 0
+    },
+    {
       "version": "5.3.4",
       "versionText": "5.3.4 正式版",
       "date": "2026-11-29",
@@ -79,14 +91,14 @@
       "size": 1528634
     }
   ],
-  "version": "5.3.4",
-  "versionText": "5.3.4 正式版",
-  "date": "2026-11-29",
-  "notes": "修正包内容：与 5.3.3.9 功能一致，只升版本号转正式版",
-  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v5.3.4/banban_5.3.4_desktop.zip",
+  "version": "6.0.1",
+  "versionText": "6.0.1 正式版",
+  "date": "2026-12-01",
+  "notes": "6.0.0.3 Beta 转正：功能不变，只升版本号并关闭 Beta 标记；首页保留新建空白白板入口，PDF 白板/贴纸/长截屏/双指缩放平移全部保留",
+  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1/banban_6.0.1_desktop.zip",
   "portableDownload": "",
-  "md5": "a01119668afc053f23cc6b00918210c8",
-  "size": 3445419,
+  "md5": "3256241d8ff5d0e1c9a50a13d612fb94",
+  "size": 3470166,
   "portableMd5": "",
   "portableSize": 0
 }
