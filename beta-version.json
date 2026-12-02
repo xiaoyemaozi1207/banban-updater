@@ -1,15 +1,27 @@
 {
-  "version": "6.0.1.1",
-  "versionText": "6.0.1.1 Beta",
+  "version": "6.0.1.2",
+  "versionText": "6.0.1.2 Beta",
   "date": "2026-12-02",
-  "notes": "首页 V5 换壳：右栏云文档/通知开发中；最近打开合并本机记录；设置齿轮与 V5 顶栏一致；PDF/白板/长截屏/C# 通信保留。",
-  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1.1/banban_6.0.1.1_desktop.zip",
+  "notes": "首页左右竖拆+桌面PDF全宽；修复白板半截笔误触双指放大被吞",
+  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1.2/banban_6.0.1.2_desktop.zip",
   "portableDownload": "",
-  "md5": "6fcf6400ccfeef310a473bdc04f350e9",
-  "size": 3485647,
+  "md5": "7906755864fc4a2e106b9e2d76774465",
+  "size": 3488328,
   "portableMd5": "",
   "portableSize": 0,
   "versions": [
+    {
+      "version": "6.0.1.2",
+      "versionText": "6.0.1.2 Beta",
+      "date": "2026-12-02",
+      "notes": "首页左右竖拆+桌面PDF全宽；修复白板半截笔误触双指放大被吞",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1.2/banban_6.0.1.2_desktop.zip",
+      "portableDownload": "",
+      "md5": "7906755864fc4a2e106b9e2d76774465",
+      "size": 3488328,
+      "portableMd5": "",
+      "portableSize": 0
+    },
     {
       "version": "6.0.1.1",
       "versionText": "6.0.1.1 Beta",
