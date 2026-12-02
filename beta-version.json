@@ -1,15 +1,27 @@
 {
-  "version": "6.0.1.2",
-  "versionText": "6.0.1.2 Beta",
+  "version": "6.0.1.3",
+  "versionText": "6.0.1.3 Beta",
   "date": "2026-12-02",
-  "notes": "首页左右竖拆+桌面PDF全宽；修复白板半截笔误触双指放大被吞",
-  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1.2/banban_6.0.1.2_desktop.zip",
+  "notes": "修复白板写半截时第二指 radius>=12 被面积擦除误判，半截笔仍会被吞；面积擦除只允许单指触发，单指 palm 先提交半截笔，双指/三指走缩放/平移",
+  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1.3/banban_6.0.1.3_desktop.zip",
   "portableDownload": "",
-  "md5": "426ee2e64276f4786514e52658141754",
-  "size": 3488494,
+  "md5": "c5f94e561c21a72c5bf369b06d7ba874",
+  "size": 3485771,
   "portableMd5": "",
   "portableSize": 0,
   "versions": [
+    {
+      "version": "6.0.1.3",
+      "versionText": "6.0.1.3 Beta",
+      "date": "2026-12-02",
+      "notes": "修复白板写半截时第二指 radius>=12 被面积擦除误判，半截笔仍会被吞；面积擦除只允许单指触发，单指 palm 先提交半截笔，双指/三指走缩放/平移",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1.3/banban_6.0.1.3_desktop.zip",
+      "portableDownload": "",
+      "md5": "c5f94e561c21a72c5bf369b06d7ba874",
+      "size": 3485771,
+      "portableMd5": "",
+      "portableSize": 0
+    },
     {
       "version": "6.0.1.2",
       "versionText": "6.0.1.2 Beta",
