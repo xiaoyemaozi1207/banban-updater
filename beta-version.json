@@ -5,8 +5,8 @@
   "notes": "修复五指拖动/手掌面积擦除时第一根手指留下的杂点；新设备未选择高一/高二/高三班级前不再用默认“班班通-01”写旧腾讯云表身份，选班后登录串行发送，同设备ID不再重复建行；侧栏与缩略图弹窗加宽到220px、渲染提升到2~2.5倍；双指缩放增加14px起步死区，手掌/四指擦除轻微抖动不再误触放大",
   "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1.5/banban_6.0.1.5_desktop.zip",
   "portableDownload": "",
-  "md5": "479f29b77d401bf3b929acd52401b4ca",
-  "size": 3509357,
+  "md5": "2f6dc6c19b6cf6c3b0eaa222078100a2",
+  "size": 3509383,
   "portableMd5": "",
   "portableSize": 0,
   "versions": [
@@ -17,8 +17,8 @@
       "notes": "修复五指拖动/手掌面积擦除时第一根手指留下的杂点；新设备未选择高一/高二/高三班级前不再用默认“班班通-01”写旧腾讯云表身份，选班后登录串行发送，同设备ID不再重复建行；侧栏与缩略图弹窗加宽到220px、渲染提升到2~2.5倍；双指缩放增加14px起步死区，手掌/四指擦除轻微抖动不再误触放大",
       "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1.5/banban_6.0.1.5_desktop.zip",
       "portableDownload": "",
-      "md5": "479f29b77d401bf3b929acd52401b4ca",
-      "size": 3509357,
+      "md5": "2f6dc6c19b6cf6c3b0eaa222078100a2",
+      "size": 3509383,
       "portableMd5": "",
       "portableSize": 0
     },
