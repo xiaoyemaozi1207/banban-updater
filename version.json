@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "6.0.2",
+      "versionText": "6.0.2 正式版",
+      "date": "2026-12-03",
+      "notes": "6.0.1.5 Beta 转正：修复五指平移/手掌面积擦除落点杂点、新设备未选班级前云端重复建身份、缩略图太糊和双指轻微误触放大；设置更新日志、白板面积擦除、首页竖拆、PDF/贴纸/长截屏/C# 通信保持不变。",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.2/banban_6.0.2_desktop.zip",
+      "portableDownload": "",
+      "md5": "7cfc45e50d16b10584edde62011404cc",
+      "size": 3506564,
+      "portableMd5": "",
+      "portableSize": 0
+    },
+    {
       "version": "6.0.1",
       "versionText": "6.0.1 正式版",
       "date": "2026-12-01",
@@ -91,14 +103,14 @@
       "size": 1528634
     }
   ],
-  "version": "6.0.1",
-  "versionText": "6.0.1 正式版",
-  "date": "2026-12-01",
-  "notes": "6.0.0.3 Beta 转正：功能不变，只升版本号并关闭 Beta 标记；首页保留新建空白白板入口，PDF 白板/贴纸/长截屏/双指缩放平移全部保留",
-  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.1/banban_6.0.1_desktop.zip",
+  "version": "6.0.2",
+  "versionText": "6.0.2 正式版",
+  "date": "2026-12-03",
+  "notes": "6.0.1.5 Beta 转正：修复五指平移/手掌面积擦除落点杂点、新设备未选班级前云端重复建身份、缩略图太糊和双指轻微误触放大；设置更新日志、白板面积擦除、首页竖拆、PDF/贴纸/长截屏/C# 通信保持不变。",
+  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.2/banban_6.0.2_desktop.zip",
   "portableDownload": "",
-  "md5": "3256241d8ff5d0e1c9a50a13d612fb94",
-  "size": 3470166,
+  "md5": "7cfc45e50d16b10584edde62011404cc",
+  "size": 3506564,
   "portableMd5": "",
   "portableSize": 0
 }
