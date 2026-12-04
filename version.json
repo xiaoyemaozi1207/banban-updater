@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "6.0.2.1",
+      "versionText": "6.0.2.1 正式版",
+      "date": "2026-12-04",
+      "notes": "6.0.2.1 Beta 转正式版：安装器合并为单 exe，WebView2 下载版引导器已内置到 安装到电脑.exe，1_安装版 不再单独放 MicrosoftEdgeWebview2Setup.exe；已安装跳过，未安装从 exe 内部释放引导器静默安装并复检，失败中止回滚；首页关闭 WebView2 原生双指缩放，PDF 自定义双指缩放保留。安装前先把 zip 完整解压，再运行 1_安装版/安装到电脑.exe。",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.2.1/banban_6.0.2.1_desktop.zip",
+      "portableDownload": "",
+      "md5": "4d032a21e3597d9f79cf6dce33f1bcd2",
+      "size": 5252738,
+      "portableMd5": "",
+      "portableSize": 0
+    },
+    {
       "version": "6.0.2",
       "versionText": "6.0.2 正式版",
       "date": "2026-12-03",
@@ -103,14 +115,14 @@
       "size": 1528634
     }
   ],
-  "version": "6.0.2",
-  "versionText": "6.0.2 正式版",
-  "date": "2026-12-03",
-  "notes": "6.0.1.5 Beta 转正：修复五指平移/手掌面积擦除落点杂点、新设备未选班级前云端重复建身份、缩略图太糊和双指轻微误触放大；设置更新日志、白板面积擦除、首页竖拆、PDF/贴纸/长截屏/C# 通信保持不变。",
-  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.2/banban_6.0.2_desktop.zip",
+  "version": "6.0.2.1",
+  "versionText": "6.0.2.1 正式版",
+  "date": "2026-12-04",
+  "notes": "6.0.2.1 Beta 转正式版：安装器合并为单 exe，WebView2 下载版引导器已内置到 安装到电脑.exe，1_安装版 不再单独放 MicrosoftEdgeWebview2Setup.exe；已安装跳过，未安装从 exe 内部释放引导器静默安装并复检，失败中止回滚；首页关闭 WebView2 原生双指缩放，PDF 自定义双指缩放保留。安装前先把 zip 完整解压，再运行 1_安装版/安装到电脑.exe。",
+  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.0.2.1/banban_6.0.2.1_desktop.zip",
   "portableDownload": "",
-  "md5": "7cfc45e50d16b10584edde62011404cc",
-  "size": 3506564,
+  "md5": "4d032a21e3597d9f79cf6dce33f1bcd2",
+  "size": 5252738,
   "portableMd5": "",
   "portableSize": 0
 }
