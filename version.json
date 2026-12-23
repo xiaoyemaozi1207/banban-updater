@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "6.2.0",
+      "versionText": "6.2.0 正式版",
+      "date": "2026-12-24",
+      "notes": "6.1.2.9 Beta 转正为 6.2.0 正式版，功能保持不变；保留云文档拖拽上传、同名自动编号及非 PDF 文件打开与转换；不包含 WPS 11.1 兜底。",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.0/banban_6.2.0_desktop.zip",
+      "portableDownload": "",
+      "md5": "d6e0b927701452399e5a320cb4c2baf2",
+      "size": 5402993,
+      "portableMd5": "",
+      "portableSize": 0
+    },
+    {
       "version": "6.1.1",
       "versionText": "6.1.1 正式版",
       "date": "2026-12-06",
@@ -139,14 +151,14 @@
       "size": 1528634
     }
   ],
-  "version": "6.1.1",
-  "versionText": "6.1.1 正式版",
-  "date": "2026-12-06",
-  "notes": "6.1.1 正式版：云文档打通，老师登录后首页直接看到自己的课件，点文件名自动下载并打开；课件库按老师隔离，互相看不到也下不了；首页首次引导改成登录后从云文档开始；管理后台只生成老师注册码，姓名科目老师自填。",
-  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.1.1/banban_6.1.1_desktop.zip",
+  "version": "6.2.0",
+  "versionText": "6.2.0 正式版",
+  "date": "2026-12-24",
+  "notes": "6.1.2.9 Beta 转正为 6.2.0 正式版，功能保持不变；保留云文档拖拽上传、同名自动编号及非 PDF 文件打开与转换；不包含 WPS 11.1 兜底。",
+  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.0/banban_6.2.0_desktop.zip",
   "portableDownload": "",
-  "md5": "60f384f678da3be336dcd1e7aeb3597c",
-  "size": 5308532,
+  "md5": "d6e0b927701452399e5a320cb4c2baf2",
+  "size": 5402993,
   "portableMd5": "",
   "portableSize": 0
 }
