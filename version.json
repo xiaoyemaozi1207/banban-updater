@@ -1,6 +1,18 @@
 {
   "versions": [
     {
+      "version": "6.2.1",
+      "versionText": "6.2.1 正式版",
+      "date": "2026-12-28",
+      "notes": "轻河 PDF 批注 6.2.1 正式版（仅安装版）：品牌更名轻河 PDF 批注；修复 4K 200% 缩放显示与工具栏溢出；界面不再展示技术校验数值；继续使用 Gitee 直链和右下角新版本提示。官网和更新包均只提供安装版，不含便携版。",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.1/QinghePDF_6.2.1_desktop.zip",
+      "portableDownload": "",
+      "md5": "a4d2e7022ccdab0104b13fc8e9facb28",
+      "size": 5462700,
+      "portableMd5": "",
+      "portableSize": 0
+    },
+    {
       "version": "6.2.0",
       "versionText": "6.2.0 正式版",
       "date": "2026-12-24",
@@ -151,14 +163,14 @@
       "size": 1528634
     }
   ],
-  "version": "6.2.0",
-  "versionText": "6.2.0 正式版",
-  "date": "2026-12-24",
-  "notes": "6.1.2.9 Beta 转正为 6.2.0 正式版，功能保持不变；保留云文档拖拽上传、同名自动编号及非 PDF 文件打开与转换；不包含 WPS 11.1 兜底。",
-  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.0/banban_6.2.0_desktop.zip",
+  "version": "6.2.1",
+  "versionText": "6.2.1 正式版",
+  "date": "2026-12-28",
+  "notes": "轻河 PDF 批注 6.2.1 正式版（仅安装版）：品牌更名轻河 PDF 批注；修复 4K 200% 缩放显示与工具栏溢出；界面不再展示技术校验数值；继续使用 Gitee 直链和右下角新版本提示。官网和更新包均只提供安装版，不含便携版。",
+  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.1/QinghePDF_6.2.1_desktop.zip",
   "portableDownload": "",
-  "md5": "d6e0b927701452399e5a320cb4c2baf2",
-  "size": 5402993,
+  "md5": "a4d2e7022ccdab0104b13fc8e9facb28",
+  "size": 5462700,
   "portableMd5": "",
   "portableSize": 0
 }
