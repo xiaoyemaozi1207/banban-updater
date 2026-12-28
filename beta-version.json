@@ -1,1 +1,62 @@
-{"version":"6.2.3","versionText":"6.2.3 正式版","date":"2026-12-28","notes":"轻河 PDF 批注 6.2.3 正式修复版（仅安装版，仅支持 Windows）：修复个别电脑安装 6.2.2 后启动提示界面文件缺失的问题；安装后逐个按 MD5 核对界面文件，启动时发现文件缺失或同长度内容损坏会自动重建；界面异常时先显示“正在修复”并自动恢复，仍失败则自动切换兜底运行目录；原有批注、白板、贴纸、头像、管理后台与云文档功能保持不变。","download":"https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.3/QinghePDF_6.2.3_desktop.zip","portableDownload":"","md5":"59e94c927a4b5434cbc093693b2ab27c","size":5480018,"portableMd5":"","portableSize":0,"versions":[{"version":"6.2.3","versionText":"6.2.3 正式版","date":"2026-12-28","notes":"轻河 PDF 批注 6.2.3 正式修复版（仅安装版，仅支持 Windows）：修复个别电脑安装 6.2.2 后启动提示界面文件缺失的问题；安装后逐个按 MD5 核对界面文件，启动时发现文件缺失或同长度内容损坏会自动重建；界面异常时先显示“正在修复”并自动恢复，仍失败则自动切换兜底运行目录；原有批注、白板、贴纸、头像、管理后台与云文档功能保持不变。","download":"https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.3/QinghePDF_6.2.3_desktop.zip","portableDownload":"","md5":"59e94c927a4b5434cbc093693b2ab27c","size":5480018,"portableMd5":"","portableSize":0},{"version":"6.2.2","versionText":"6.2.2 正式版","date":"2026-12-28","notes":"轻河 PDF 批注 6.2.2 正式版（仅安装版，仅支持 Windows）：新增管理员入口，管理员可从软件内直接打开轻河管理后台；支持云端头像同步；登录、心跳、注册与配对上报产品类型和版本；兼容旧版服务端接口；继续使用 Gitee 直链和右下角新版本提示。","download":"https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.2/QinghePDF_6.2.2_desktop.zip","portableDownload":"","md5":"d47cd2850ec845987e59ff9b061073d5","size":5472133,"portableMd5":"","portableSize":0},{"version":"6.2.1","versionText":"6.2.1 正式版","date":"2026-12-28","notes":"轻河 PDF 批注 6.2.1 正式版（仅安装版）：品牌更名轻河 PDF 批注；修复 4K 200% 缩放显示与工具栏溢出；界面不再展示技术校验数值；修复启动时界面脚本被占用或损坏导致提示“缺少 UI”的问题（启动时自动校验并重写界面文件）；继续使用 Gitee 直链和右下角新版本提示。官网和更新包均只提供安装版，不含便携版。","download":"https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.1/QinghePDF_6.2.1_desktop.zip","portableDownload":"","md5":"d1bacfe2cbecc0253d7913e75581a995","size":5463196,"portableMd5":"","portableSize":0}]}
+{
+  "version": "6.2.4.1",
+  "versionText": "6.2.4.1 Beta",
+  "date": "2026-12-29",
+  "notes": "轻河 PDF 批注 6.2.4.1 Beta（仅安装版，仅支持 Windows）：云端云文档下载改为 500KB 分段续传，下载中途断网、切换线路、关闭软件重开都会从已下载的位置接着下，不用从头再来；遇到单段网络抖动自动重试并换备用线路续传；旧服务端不支持分段时自动退回整文件下载，兼容保持不变；原有批注、白板、贴纸、头像、管理后台功能保持不变。",
+  "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.4.1/QinghePDF_6.2.4.1_Beta_desktop.zip",
+  "portableDownload": "",
+  "md5": "0ea2a5dfae6accc504ab0c6a327616cd",
+  "size": 5482094,
+  "portableMd5": "",
+  "portableSize": 0,
+  "versions": [
+    {
+      "version": "6.2.4.1",
+      "versionText": "6.2.4.1 Beta",
+      "date": "2026-12-29",
+      "notes": "轻河 PDF 批注 6.2.4.1 Beta（仅安装版，仅支持 Windows）：云端云文档下载改为 500KB 分段续传，下载中途断网、切换线路、关闭软件重开都会从已下载的位置接着下，不用从头再来；遇到单段网络抖动自动重试并换备用线路续传；旧服务端不支持分段时自动退回整文件下载，兼容保持不变；原有批注、白板、贴纸、头像、管理后台功能保持不变。",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.4.1/QinghePDF_6.2.4.1_Beta_desktop.zip",
+      "portableDownload": "",
+      "md5": "0ea2a5dfae6accc504ab0c6a327616cd",
+      "size": 5482094,
+      "portableMd5": "",
+      "portableSize": 0
+    },
+    {
+      "version": "6.2.3",
+      "versionText": "6.2.3 正式版",
+      "date": "2026-12-28",
+      "notes": "轻河 PDF 批注 6.2.3 正式修复版（仅安装版，仅支持 Windows）：修复个别电脑安装 6.2.2 后启动提示界面文件缺失的问题；安装后逐个按 MD5 核对界面文件，启动时发现文件缺失或同长度内容损坏会自动重建；界面异常时先显示“正在修复”并自动恢复，仍失败则自动切换兜底运行目录；原有批注、白板、贴纸、头像、管理后台与云文档功能保持不变。",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.3/QinghePDF_6.2.3_desktop.zip",
+      "portableDownload": "",
+      "md5": "59e94c927a4b5434cbc093693b2ab27c",
+      "size": 5480018,
+      "portableMd5": "",
+      "portableSize": 0
+    },
+    {
+      "version": "6.2.2",
+      "versionText": "6.2.2 正式版",
+      "date": "2026-12-28",
+      "notes": "轻河 PDF 批注 6.2.2 正式版（仅安装版，仅支持 Windows）：新增管理员入口，管理员可从软件内直接打开轻河管理后台；支持云端头像同步；登录、心跳、注册与配对上报产品类型和版本；兼容旧版服务端接口；继续使用 Gitee 直链和右下角新版本提示。",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.2/QinghePDF_6.2.2_desktop.zip",
+      "portableDownload": "",
+      "md5": "d47cd2850ec845987e59ff9b061073d5",
+      "size": 5472133,
+      "portableMd5": "",
+      "portableSize": 0
+    },
+    {
+      "version": "6.2.1",
+      "versionText": "6.2.1 正式版",
+      "date": "2026-12-28",
+      "notes": "轻河 PDF 批注 6.2.1 正式版（仅安装版）：品牌更名轻河 PDF 批注；修复 4K 200% 缩放显示与工具栏溢出；界面不再展示技术校验数值；修复启动时界面脚本被占用或损坏导致提示“缺少 UI”的问题（启动时自动校验并重写界面文件）；继续使用 Gitee 直链和右下角新版本提示。官网和更新包均只提供安装版，不含便携版。",
+      "download": "https://gitee.com/xiaoyemaozi/banban-pdf-annotator/releases/download/v6.2.1/QinghePDF_6.2.1_desktop.zip",
+      "portableDownload": "",
+      "md5": "d1bacfe2cbecc0253d7913e75581a995",
+      "size": 5463196,
+      "portableMd5": "",
+      "portableSize": 0
+    }
+  ]
+}
